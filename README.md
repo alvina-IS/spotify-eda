@@ -26,12 +26,3 @@ This project presents an Exploratory Data Analysis (EDA) of Spotify track attrib
 ## Usage
 1. Open `spotify_eda.ipynb` in VS Code or Jupyter Notebook with a Python 3 environment (`pandas`, `numpy`, `matplotlib`, `seaborn`).
 2. Run the cells sequentially (or view the saved cell outputs directly on GitHub).
-'@
-
- [System.IO.File]::WriteAllText("$PWD\README.md", $readme, [System.Text.UTF8Encoding]::new($false))
- 
-git add README.md
-
-git commit -m "Format README with proper headings and markdown"
-
-git push
