@@ -1,5 +1,5 @@
-﻿$readme = @'
-# Spotify Tracks — Exploratory Data Analysis
+﻿
+# 🎧 Spotify Tracks — Exploratory Data Analysis (EDA)
 
 ## Overview
 This project presents an Exploratory Data Analysis (EDA) of Spotify track attributes to examine popularity distributions, genre volume versus popularity, musical mode and explicitness patterns, audio feature correlations, and high-energy/danceable tracks with lower popularity.
@@ -28,7 +28,10 @@ This project presents an Exploratory Data Analysis (EDA) of Spotify track attrib
 2. Run the cells sequentially (or view the saved cell outputs directly on GitHub).
 '@
 
-[System.IO.File]::WriteAllText("$PWD\README.md", $readme, [System.Text.UTF8Encoding]::new($false))
+ [System.IO.File]::WriteAllText("$PWD\README.md", $readme, [System.Text.UTF8Encoding]::new($false))
+ 
 git add README.md
+
 git commit -m "Format README with proper headings and markdown"
+
 git push
